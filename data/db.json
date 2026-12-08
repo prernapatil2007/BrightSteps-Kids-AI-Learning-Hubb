@@ -1,0 +1,443 @@
+{
+  "users": [],
+  "progress": [],
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Alphabet Adventure: A to E",
+      "subject": "English",
+      "grade": "Nursery",
+      "topic": "Letters",
+      "emoji": "🔤",
+      "description": "Learn A to E with sounds and simple words.",
+      "videoSearch": "alphabet A to E phonics for nursery kids",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which letter comes first?",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Counting 1 to 10",
+      "subject": "Maths",
+      "grade": "Nursery",
+      "topic": "Numbers",
+      "emoji": "🔢",
+      "description": "Count from 1 to 10 with fun objects.",
+      "videoSearch": "counting numbers 1 to 10 for nursery children",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "What comes after 4?",
+          "options": [
+            "3",
+            "5",
+            "7"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Colours Around Us",
+      "subject": "Art",
+      "grade": "Nursery",
+      "topic": "Colours",
+      "emoji": "🎨",
+      "description": "Discover basic colours in everyday objects.",
+      "videoSearch": "learn colours names for preschool kids",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "What colour is a ripe banana?",
+          "options": [
+            "Blue",
+            "Yellow",
+            "Purple"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "ABC Phonics and Beginning Sounds",
+      "subject": "English",
+      "grade": "LKG",
+      "topic": "Phonics",
+      "emoji": "🗣️",
+      "description": "Hear letter sounds and practise simple words.",
+      "videoSearch": "ABC phonics letter sounds for LKG kindergarten",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which sound does B make?",
+          "options": [
+            "buh",
+            "sss",
+            "mmm"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Shapes Around Us",
+      "subject": "Maths",
+      "grade": "LKG",
+      "topic": "Shapes",
+      "emoji": "🔺",
+      "description": "Recognise circles, squares, triangles and rectangles.",
+      "videoSearch": "shapes for kindergarten circle square triangle",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "How many sides does a triangle have?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "My Body and Five Senses",
+      "subject": "EVS",
+      "grade": "LKG",
+      "topic": "My Body",
+      "emoji": "🧍",
+      "description": "Learn about body parts and our five senses.",
+      "videoSearch": "five senses and body parts for kindergarten",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which body part helps us hear?",
+          "options": [
+            "Eyes",
+            "Ears",
+            "Nose"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Simple Words and Reading",
+      "subject": "English",
+      "grade": "UKG",
+      "topic": "Reading",
+      "emoji": "📖",
+      "description": "Read simple words and short sentences.",
+      "videoSearch": "UKG kindergarten simple words reading lesson",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which word starts with C?",
+          "options": [
+            "Cat",
+            "Ball",
+            "Sun"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Addition with Pictures",
+      "subject": "Maths",
+      "grade": "UKG",
+      "topic": "Addition",
+      "emoji": "➕",
+      "description": "Add small numbers using pictures and objects.",
+      "videoSearch": "addition for kindergarten with pictures",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "2 + 1 = ?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Animals and Their Homes",
+      "subject": "EVS",
+      "grade": "UKG",
+      "topic": "Animals",
+      "emoji": "🐾",
+      "description": "Meet animals and learn where they live.",
+      "videoSearch": "animals and their homes for kindergarten kids",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Where does a bird live?",
+          "options": [
+            "Nest",
+            "Den",
+            "Stable"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "English Grammar: Nouns",
+      "subject": "English",
+      "grade": "Grade 1",
+      "topic": "Grammar",
+      "emoji": "✏️",
+      "description": "Understand naming words with easy examples.",
+      "videoSearch": "nouns naming words for class 1 English",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which is a noun?",
+          "options": [
+            "Run",
+            "Apple",
+            "Quickly"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Addition and Subtraction",
+      "subject": "Maths",
+      "grade": "Grade 1",
+      "topic": "Numbers",
+      "emoji": "➕",
+      "description": "Practise simple addition and subtraction.",
+      "videoSearch": "addition subtraction for class 1 maths",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "5 - 2 = ?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Plants Around Us",
+      "subject": "Science",
+      "grade": "Grade 2",
+      "topic": "Plants",
+      "emoji": "🌱",
+      "description": "Learn the basic parts of a plant and what they do.",
+      "videoSearch": "parts of a plant for class 2 science",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which part takes in water?",
+          "options": [
+            "Root",
+            "Flower",
+            "Fruit"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Time and Calendar",
+      "subject": "Maths",
+      "grade": "Grade 2",
+      "topic": "Time",
+      "emoji": "🕒",
+      "description": "Learn days, months and reading time basics.",
+      "videoSearch": "time calendar days months class 2 maths",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "How many days are in a week?",
+          "options": [
+            "5",
+            "7",
+            "10"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Water: Uses and Saving",
+      "subject": "EVS",
+      "grade": "Grade 3",
+      "topic": "Water",
+      "emoji": "💧",
+      "description": "Explore why water is important and how to save it.",
+      "videoSearch": "water uses conservation class 3 EVS",
+      "duration": "5–10 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "Which is a way to save water?",
+          "options": [
+            "Leave tap on",
+            "Fix leaking tap",
+            "Waste water"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Multiplication Tables",
+      "subject": "Maths",
+      "grade": "Grade 3",
+      "topic": "Multiplication",
+      "emoji": "✖️",
+      "description": "Learn multiplication as repeated addition.",
+      "videoSearch": "multiplication tables for class 3 maths",
+      "duration": "5–10 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "3 x 2 = ?",
+          "options": [
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "The Solar System",
+      "subject": "Science",
+      "grade": "Grade 4",
+      "topic": "Space",
+      "emoji": "🪐",
+      "description": "Explore the Sun and the eight planets.",
+      "videoSearch": "solar system planets for class 4 science",
+      "duration": "5–10 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "Which star is at the centre of our solar system?",
+          "options": [
+            "Sun",
+            "Sirius",
+            "Polaris"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Computer Basics",
+      "subject": "Computer",
+      "grade": "Grade 4",
+      "topic": "Computers",
+      "emoji": "💻",
+      "description": "Learn about computers and their main parts.",
+      "videoSearch": "computer basics parts of computer for class 4",
+      "duration": "5–10 min",
+      "level": "Beginner",
+      "questions": [
+        {
+          "q": "Which part shows pictures?",
+          "options": [
+            "Monitor",
+            "Mouse",
+            "Keyboard"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Fractions: Parts of a Whole",
+      "subject": "Maths",
+      "grade": "Grade 5",
+      "topic": "Fractions",
+      "emoji": "🍕",
+      "description": "Understand halves, thirds and quarters.",
+      "videoSearch": "fractions for class 5 maths visual lesson",
+      "duration": "5–10 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "How many halves make one whole?",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "The Human Digestive System",
+      "subject": "Science",
+      "grade": "Grade 5",
+      "topic": "Human Body",
+      "emoji": "🫀",
+      "description": "Follow the journey of food through our body.",
+      "videoSearch": "digestive system for class 5 science",
+      "duration": "5–10 min",
+      "level": "Intermediate",
+      "questions": [
+        {
+          "q": "Where does digestion begin?",
+          "options": [
+            "Mouth",
+            "Lungs",
+            "Heart"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
